@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Api</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  </head>
+  <body>
+    <!--NAVBAR-->
+    <nav class="navbar navbar-expand-lg fixed-top bg-dark" data-bs-theme="dark">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="#">🕹️Videogames</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-contend-end" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#news">News</a>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link " href="#Resenas">Reseñas</a>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link " aria-current="page" href="#ranking">Top Juegos</a>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link " aria-current="page" href="#entrevistas">Entrevistas</a>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link " aria-current="page" href="#suscribete">Suscribite</a>
+                </li>
+                <li class   ="nav-item">
+                <a class="nav-link " aria-current="page" href="#FAQ">FAQ</a>
+                </li>
+            </ul>
+            </div>
+        </div>
+    </nav>
+    <!--HEADER-->
+    <header class="hero-video">
+        <video autoplay loop muted playsinline class="w-100 bg-video">
+            <source src="videos/111244-690770621.mp4" type="video/mp4">
+            <source src="videos/111244-690770621.mp4" type="video/webm">
+        </video>
+        <div class="hero-content    ">
+            <h1>Explora el universo Gamer</h1>
+            <p>Noticias, Reseñas, Lanzamientos y màs</p>
+            <a href="" class="btn btn-lg">Ver novedades</a>
+        </div>
+    </header>
+    <!--NEWS-->
+    <section id="news" class="bg-dark">
+      <div class="container">
+        <h2 class="section-title ">🗞️Noticias destacadas</h2>
+        <div class="row">
+
+          <!--Noticias-->
+          <div class="col-sm-12 col-md-6 col-lg-4 mb-3">
+            <div class="card h-100 text-white border-0">
+              <img src="imagenes/desert-lynx-2603457_640.jpg" class="card-img-top" alt="fornite">
+              <div class="card-body">
+                <h5>Fortnite Lanza nueva temporada</h5>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eos est sapiente reiciendis repudiandae quo alias! Fugiat quia sit inventore aut, ex perferendis, tempore eveniet vel sint consequuntur ipsam ratione dolorem?</p>
+                <a href="#" class="btn btn-outline-light">Leer mas</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-12 col-md-6 col-lg-4 mb-3">
+            <div class="card h-100 text-white border-0">
+              <img src="imagenes/desert-lynx-4630313_640.jpg" class="card-img-top" alt="fornite">
+              <div class="card-body">
+                <h5>Fortnite Lanza nueva temporada</h5>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eos est sapiente reiciendis repudiandae quo alias! Fugiat quia sit inventore aut, ex perferendis, tempore eveniet vel sint consequuntur ipsam ratione dolorem?</p>
+                <a href="#" class="btn btn-outline-light">Leer mas</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-12 col-md-6 col-lg-4 mb-3">
+            <div class="card h-100 text-white border-0">
+              <img src="imagenes/south-africa-1352255_640.jpg" class="card-img-top" alt="fornite">
+              <div class="card-body">
+                <h5>Fortnite Lanza nueva temporada</h5>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eos est sapiente reiciendis repudiandae quo alias! Fugiat quia sit inventore aut, ex perferendis, tempore eveniet vel sint consequuntur ipsam ratione dolorem?</p>
+                <a href="#" class="btn btn-outline-light">Leer mas</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+    <!--Reseñas-->
+    <section id="Resenas" class="bg-dark">
+      <div class="container">
+        <h2 class="section-title">Reseñas Recientes</h2>
+        <div class="row">
+          <div class="col" style="margin-top: 20px;">
+            <div class="card h-100 text-white cardResena">
+              <div class="row ">
+                <div class="col-md-4">
+                  <img src="imagenes/desert-lynx-2603462_640.jpg" alt=""class="img-fluid rounded-start">
+                </div>
+                <div class="col-md-8">
+                    <div class="card-body">
+                      <h5>titulo</h5>
+                      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto quia tempora id culpa voluptatum, vero blanditiis animi vel alias similique sint consequuntur ipsum minus praesentium quam possimus, delectus porro officia.</p>
+                      <span>⭐⭐⭐⭐⭐(5/5)</span>
+                      <a href="" class="btn btn-outline-light">Ver analisis completo</a>
+                    </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col" style="margin-top: 20px;">
+            <div class="card h-100 text-white cardResena">
+              <div class="row ">
+                <div class="col-md-4">
+                  <img src="imagenes/caracal-819978_640.jpg" alt=""class="img-fluid rounded-start">
+                </div>
+                <div class="col-md-8">
+                    <div class="card-body">
+                      <h5>titulo</h5>
+                      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto quia tempora id culpa voluptatum, vero blanditiis animi vel alias similique sint consequuntur ipsum minus praesentium quam possimus, delectus porro officia.</p>
+                      <span>⭐⭐⭐⭐⭐(5/5)</span>
+                      <a href="" class="btn btn-outline-light">Ver analisis completo</a>
+                    </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+
+          <div class="col" style="margin-top: 20px;">
+            <div class="card h-100 text-white cardResena">
+              <div class="row ">
+                <div class="col-md-4">
+                  <img src="imagenes/caracal-7282568_640.jpg" alt=""class="img-fluid rounded-start">
+                </div>
+                <div class="col-md-8">
+                    <div class="card-body">
+                      <h5>titulo</h5>
+                      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto quia tempora id culpa voluptatum, vero blanditiis animi vel alias similique sint consequuntur ipsum minus praesentium quam possimus, delectus porro officia.</p>
+                      <span>⭐⭐⭐⭐⭐(5/5)</span>
+                      <a href="" class="btn btn-outline-light">Ver analisis completo</a>
+                    </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col" style="margin-top: 20px;">
+            <div class="card h-100 text-white cardResena">
+              <div class="row ">
+                <div class="col-md-4">
+                  <img src="imagenes/caracal-4336576_640.jpg" alt=""class="img-fluid rounded-start">
+                </div>
+                <div class="col-md-8">
+                    <div class="card-body">
+                      <h5>titulo</h5>
+                      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto quia tempora id culpa voluptatum, vero blanditiis animi vel alias similique sint consequuntur ipsum minus praesentium quam possimus, delectus porro officia.</p>
+                      <span>⭐⭐⭐⭐⭐(5/5)</span>
+                      <a href="" class="btn btn-outline-light">Ver analisis completo</a>
+                    </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--top juegos-->
+    <section id="ranking" class="text-white bg-dark text-center">
+      <div class="container">
+        <h2>🏆 Top Juegos Populares</h2>
+        <div class="row">
+
+          <div class="col-md-4 mb-3 ">
+            <div class="card bg-black text-white border-0 h-100 shadow">
+                <img src="imagenes/animals-3013308_640.jpg" class="card-img-top" alt="fornite">
+                <div class="card-body bg-dark">
+                  <h5>#1 Lince1</h5>
+                  <p class="card-title ">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Et sequi quas voluptas repellendus? Ratione pariatur hic ullam eveniet est iusto eos, voluptate voluptatibus, ad quam blanditiis amet aliquid suscipit corrupti.</p>
+                    <div class="progress" role="progressbar" aria-label="Success example" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100">
+                      <div class="progress-bar bg-success" style="width: 98%">98%</div>
+                    </div>
+                  <span class="small text-muted">Popularidad Global</span>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 mb-3">
+            <div class="card bg-black text-white border-0 h-100 shadow">
+                <img src="imagenes/lynx-2482959_640.jpg" class="card-img-top" alt="fornite">
+                <div class="card-body bg-dark">
+                  <h5>#2 Lince2</h5>
+                  <p class="card-title ">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Et sequi quas voluptas repellendus? Ratione pariatur hic ullam eveniet est iusto eos, voluptate voluptatibus, ad quam blanditiis amet aliquid suscipit corrupti.</p>
+                    <div class="progress" role="progressbar" aria-label="Success example" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100">
+                      <div class="progress-bar bg-warning" style="width: 85%">85%</div>
+                    </div>
+                  <span class="small text-muted">Popularidad Global</span>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 mb-3">
+            <div class="card bg-black text-white border-0 h-100 shadow">
+                <img src="imagenes/lynx-5204667_640.jpg" class="card-img-top" alt="fornite">
+                <div class="card-body bg-dark">
+                  <h5>#3 Lince3</h5>
+                  <p class="card-title ">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Et sequi quas voluptas repellendus? Ratione pariatur hic ullam eveniet est iusto eos, voluptate voluptatibus, ad quam blanditiis amet aliquid suscipit corrupti.</p>
+                    <div class="progress" role="progressbar" aria-label="Success example" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100">
+                      <div class="progress-bar bg-info" style="width: 72%">72%</div>
+                    </div>
+                  <span class="small text-muted">Popularidad Global</span>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 mb-3">
+            <div class="card bg-black text-white border-0 h-100 shadow">
+                <img src="imagenes/caracal-7750332_640.jpg" class="card-img-top" alt="fornite">
+                <div class="card-body bg-dark">
+                  <h5>#4 Lince4</h5>
+                  <p class="card-title ">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Et sequi quas voluptas repellendus? Ratione pariatur hic ullam eveniet est iusto eos, voluptate voluptatibus, ad quam blanditiis amet aliquid suscipit corrupti.</p>
+                    <div class="progress" role="progressbar" aria-label="Success example" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100">
+                      <div class="progress-bar bg-danger" style="width: 67%">67%</div>
+                    </div>
+                  <span class="small text-muted">Popularidad Global</span>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-md-6  mb-3">
+            <div class="card bg-black text-white border-0 h-100 shadow">
+                <img src="imagenes/lynx-652356_640.jpg" class="card-img-top" alt="fornite">
+                <div class="card-body bg-dark">
+                  <h5>#5 Lince5</h5>
+                  <p class="card-title ">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Et sequi quas voluptas repellendus? Ratione pariatur hic ullam eveniet est iusto eos, voluptate voluptatibus, ad quam blanditiis amet aliquid suscipit corrupti.</p>
+                    <div class="progress" role="progressbar" aria-label="Success example" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100">
+                      <div class="progress-bar " style="width: 59%">59%</div>
+                    </div>
+                  <span class="small text-muted">Popularidad Global</span>
+                </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+    <!-- Entrevistas-->
+     <section id="entrevistas" class="bg-black text-white">
+      <div class="container ">
+        <h2 class="section-title">🎙️ Entrevistas Exclusivas</h2>
+        <div class="row">
+
+          <div class="col-md-6 ">
+            <div class="card h-100 text-white segundocard mb-2">
+              <div class="row">
+                <div class="col-md-5">
+                    <img src="imagenes/young-lynx-7132789_640.jpg" alt="" class="img-fluid rounded-start">
+                </div>
+                <div class="col-md-7">
+                  <div class="card-body">
+                    <h5 class="card-title">Carlos "StreamerKiller" Mendoza</h5>
+                    <p><i>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugiat recusandae nisi ipsum deserunt</i></p>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dignissimos fugiat dolores modi quasi nostrum qui explicabo</p>
+                    <a href="#" class="btn btn-outline-light">Leer entrevista</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 ">
+            <div class="card h-100 text-white segundocard mb-2">
+              <div class="row">
+                <div class="col-md-5">
+                    <img src="imagenes/caracal-902444_640.jpg" alt="" class="img-fluid rounded-start">
+                </div>
+                <div class="col-md-7">
+                  <div class="card-body">
+                    <h5 class="card-title">Carlos "StreamerKiller" Mendoza</h5>
+                    <p><i>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugiat recusandae nisi ipsum deserunt</i></p>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dignissimos fugiat dolores modi quasi nostrum qui explicabo</p>
+                    <a href="#" class="btn btn-outline-light">Leer entrevista</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 ">
+            <div class="card h-100 text-white segundocard mt-2 mb-2">
+              <div class="row">
+                <div class="col-md-5">
+                    <img src="imagenes/caracal-4012455_640.jpg" alt="" class="img-fluid rounded-start">
+                </div>
+                <div class="col-md-7">
+                  <div class="card-body">
+                    <h5 class="card-title">Carlos "StreamerKiller" Mendoza</h5>
+                    <p><i>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugiat recusandae nisi ipsum deserunt</i></p>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dignissimos fugiat dolores modi quasi nostrum qui explicabo</p>
+                    <a href="#" class="btn btn-outline-light">Leer entrevista</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+     </section>
+    <!--SUSCRIBETE-->
+    <section id="suscribete" class="text-center bg-dark text-white"> 
+      <h2 class="section-title">🎫Suscribete a nuestro boletín </h2>
+      <div class="row text-center">
+        <p>Recibe novedades, lanzamientos y contenido exclusivo directamente en tu correo.</p>
+      </div>
+      <form action="" class="row justify-content-center">
+        <div class="col-md-6">
+          <input type="email" class="form-control form-control-lg bg-black text-white border-secundary" placeholder="Ingresa tu correo electronico">
+        </div>
+        <div class="col-md-2">
+          <button type="submit" class="btn btn-danger">Enviar</button>
+        </div>
+      </form>
+      <hr class="my-5 border-primary mx-3">
+    </section>
+      <!--opiniones-->
+      <section id="testimonios" class="bg-dark text-white text-center">
+        <h2 class="section-title">💬 Lo que dicen nuestros lectores</h2>
+        <div class="container py-5">
+          <div class="row">
+            <div class="col-md-4 mb-4">
+              <div class="card bg-black text-white border-secondary h-100">
+                <div class="card-body">
+                  <div class="card-text">"Me encanta cómo cubren los torneos de esports. Siempre están actualizados."</div>
+                  <div class="card-subtitle text-muted mt-3">- Camila R. Fan de Valorant</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+              <div class="card bg-black text-white border-secondary h-100">
+                <div class="card-body">
+                  <div class="card-text">"Gracias a ustedes no me pierdo ningún partido de LoL. ¡Excelente cobertura!"</div>
+                  <div class="card-subtitle text-muted mt-3">- Javier M. Jugador de LoL</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+              <div class="card bg-black text-white border-secondary h-100">
+                <div class="card-body">
+                  <div class="card-text">"Su análisis post-partido es lo mejor. Muy detallado y fácil de entender."</div>
+                  <div class="card-subtitle text-muted mt-3">- Lucía T. Streamer de Dota 2</div>
+                </div>
+              </div>
+            </div>
+          </div> 
+        </div> 
+      <hr class="m-0 border-primary mx-3">
+      </section>
+      <!--FAQ-->
+      <section id="FAQ" class="bg-dark text-white text-center">
+        <h2 class="section-title">❓Preguntas Frecuentes</h2>
+        <div class="container">
+          <div class="accordion accordion-flush bg-black text-white " id="accordionExample">
+          <div class="accordion-item bg-black text-white">
+            <h2 class="accordion-header ">
+              <button class="accordion-button bg-black text-white" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                ¿Cadá cuanto publican nuevo contenido?
+              </button>
+            </h2>
+            <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                <div class="acordion-body">Publicamos nuevo contenido cada que podemos porque si.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item bg-black text-white">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed bg-black text-white" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                ¿Puedo colaborar con artículos o reseñas?
+              </button>
+            </h2>
+            <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                <div class="acordion-body">Para que si sabes que lo vas a hacer mal.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item bg-black text-white">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed bg-black text-white" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                ¿Como puedo apoyar el blog?
+              </button>
+            </h2>
+            <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                <div class="acordion-body">Callandote y solo leyendo.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        </div>
+      </section>
+      <!--Footer-->
+      <footer>
+        <div class="container-fluid bg-black text-white px-5">
+          <div class="row">
+            <div class="col-md-4">
+              <h3 class="text-danger">🎮 Zona Gamer</h3>
+              <p>Explora el universo gamer con noticias, reseñas, rankings, entrevistas y mucho mas. Actualizado semanalmente.</p>
+            </div>
+            <div class="col-md-4">
+              <h3 class="text-light">Navegacion</h3>
+              <ul class="list-unstyled">
+                <li><a href="#news" class="text-decoration-none text-muted">📰Noticias</a></li>
+                <li><a href="#Resenas" class="text-decoration-none text-muted">🎮Reseñas</a></li>
+                <li><a href="#ranking" class="text-decoration-none text-muted">⭐Top juegos</a></li>
+                <li><a href="#entrevistas" class="text-decoration-none text-muted">🎙️Entrevistas</a></li>
+                <li><a href="#FAQ" class="text-decoration-none text-muted">❓FAQ</a></li>
+              </ul>
+            </div>
+            <div class="col-md-4">
+              <h3 class="text-light">Siguenos</h3>
+              <div class="d-flex gap-3">
+                <a href="#" class="text-danger"><i class="bi bi-youtube"></i></a>
+                <a href="#" class="text-warning"><i class="bi bi-twitter"></i></a>
+                <a href="#" class="text-succes"><i class="bi bi-discord"></i></a>
+                <a href="#" class="text-primary"><i class="bi bi-twitch"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="row">
+            <hr class="m-0 border-primary mx-3">
+            <p class="text-center text-muted small py-3 mb-0">&copy; 2025 Zona Gamer. Todos los derechos reservados.</p>
+          </div>
+        </div>
+      </footer>
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    </body>
+  </html>
+
+
